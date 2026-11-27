@@ -1,4 +1,7 @@
 archive/
 tai/
+output_video/
+nihak/
+aide/
 Dataset_1/
 *.pt
